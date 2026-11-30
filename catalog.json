@@ -18515,8 +18515,54 @@
    "kind": "speech",
    "faces": [],
    "legacy_faces": [],
+   "hint": "鬥技場的冠軍呂奇。分鏡用「冠軍呂奇央冋」指場上的他（程式靠這個名字找到他）；遊戲裡的名牌寫 plate＝他原本的名字「呂奇央冋」",
    "no_portrait": true,
    "meet_event": "colosseum_meet_champion_luqi"
+  },
+  {
+   "id": "blackwing_knight",
+   "label": "勇者・乂o黑羽o乂",
+   "kind": "speech",
+   "faces": [],
+   "legacy_faces": [],
+   "hint": "黑羽小隊（王城戰）的黑騎士。勇者類（勇者・XX）一律沒有立繪：只有名牌和台詞",
+   "no_portrait": true
+  },
+  {
+   "id": "blackwing_axe",
+   "label": "勇者・梅子",
+   "kind": "speech",
+   "faces": [],
+   "legacy_faces": [],
+   "hint": "黑羽小隊（王城戰）：狂戰士，斧頭，前排。勇者類（勇者・XX）一律沒有立繪：只有名牌和台詞",
+   "no_portrait": true
+  },
+  {
+   "id": "blackwing_healer",
+   "label": "勇者・薄荷綠",
+   "kind": "speech",
+   "faces": [],
+   "legacy_faces": [],
+   "hint": "黑羽小隊（王城戰）：綠毛牧師，後排。勇者類（勇者・XX）一律沒有立繪：只有名牌和台詞",
+   "no_portrait": true
+  },
+  {
+   "id": "blackwing_ninja",
+   "label": "勇者・給貓卍金幣",
+   "kind": "speech",
+   "faces": [],
+   "legacy_faces": [],
+   "hint": "黑羽小隊（王城戰）：紫忍。勇者類（勇者・XX）一律沒有立繪：只有名牌和台詞",
+   "no_portrait": true
+  },
+  {
+   "id": "blackwing_mage",
+   "label": "勇者・OvO",
+   "kind": "speech",
+   "faces": [],
+   "legacy_faces": [],
+   "hint": "黑羽小隊（王城戰）：藍法，雷系。勇者類（勇者・XX）一律沒有立繪：只有名牌和台詞",
+   "no_portrait": true
   },
   {
    "id": "narrator",
