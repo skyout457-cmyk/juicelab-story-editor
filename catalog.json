@@ -18399,7 +18399,7 @@
     }
    ],
    "legacy_faces": [],
-   "hint": "奧蘭角鬥場（鬥技場）的主人：狐耳、紅色禮服、手上拿著鈴鐺；十連戰要她同意才開打。立繪只有一張（平常），沒有效果層；情緒靠表符"
+   "hint": "鬥技場的主人：狐耳、紅色禮服、手上拿著鈴鐺；十連戰要她同意才開打。立繪只有一張（平常），沒有效果層；情緒靠表符"
   },
   {
    "id": "hero_swordsman",
@@ -18523,46 +18523,201 @@
    "id": "blackwing_knight",
    "label": "勇者・乂o黑羽o乂",
    "kind": "speech",
-   "faces": [],
+   "faces": [
+    {
+     "key": "平常",
+     "set": "normal",
+     "face": "neutral",
+     "layers": [],
+     "by_design": false,
+     "ok": [
+      0
+     ],
+     "combos": [
+      {
+       "m": 0,
+       "cell": "勇者・乂o黑羽o乂，平常",
+       "portrait": {
+        "sprite": "",
+        "frame": 0,
+        "who": "blackwing_knight",
+        "label": "",
+        "missing": false,
+        "spec": {
+         "who": "blackwing_knight",
+         "set": "normal",
+         "face": "neutral",
+         "fx": 0
+        }
+       }
+      }
+     ],
+     "sprite": "",
+     "frame": 0
+    }
+   ],
    "legacy_faces": [],
-   "hint": "黑羽小隊（王城戰）的黑騎士。勇者類（勇者・XX）一律沒有立繪：只有名牌和台詞",
-   "no_portrait": true
+   "hint": "黑羽小隊（王城戰）的黑騎士。立繪只有一張（平常），沒有效果層；情緒靠表符"
   },
   {
    "id": "blackwing_axe",
    "label": "勇者・梅子",
    "kind": "speech",
-   "faces": [],
+   "faces": [
+    {
+     "key": "平常",
+     "set": "normal",
+     "face": "neutral",
+     "layers": [],
+     "by_design": false,
+     "ok": [
+      0
+     ],
+     "combos": [
+      {
+       "m": 0,
+       "cell": "勇者・梅子，平常",
+       "portrait": {
+        "sprite": "",
+        "frame": 0,
+        "who": "blackwing_axe",
+        "label": "",
+        "missing": false,
+        "spec": {
+         "who": "blackwing_axe",
+         "set": "normal",
+         "face": "neutral",
+         "fx": 0
+        }
+       }
+      }
+     ],
+     "sprite": "",
+     "frame": 0
+    }
+   ],
    "legacy_faces": [],
-   "hint": "黑羽小隊（王城戰）：狂戰士，斧頭，前排。勇者類（勇者・XX）一律沒有立繪：只有名牌和台詞",
-   "no_portrait": true
+   "hint": "黑羽小隊（王城戰）：狂戰士，斧頭，前排。立繪只有一張（平常），沒有效果層；情緒靠表符"
   },
   {
    "id": "blackwing_healer",
    "label": "勇者・薄荷綠",
    "kind": "speech",
-   "faces": [],
+   "faces": [
+    {
+     "key": "平常",
+     "set": "normal",
+     "face": "neutral",
+     "layers": [],
+     "by_design": false,
+     "ok": [
+      0
+     ],
+     "combos": [
+      {
+       "m": 0,
+       "cell": "勇者・薄荷綠，平常",
+       "portrait": {
+        "sprite": "",
+        "frame": 0,
+        "who": "blackwing_healer",
+        "label": "",
+        "missing": false,
+        "spec": {
+         "who": "blackwing_healer",
+         "set": "normal",
+         "face": "neutral",
+         "fx": 0
+        }
+       }
+      }
+     ],
+     "sprite": "",
+     "frame": 0
+    }
+   ],
    "legacy_faces": [],
-   "hint": "黑羽小隊（王城戰）：綠毛牧師，後排。勇者類（勇者・XX）一律沒有立繪：只有名牌和台詞",
-   "no_portrait": true
+   "hint": "黑羽小隊（王城戰）：綠毛牧師，後排。立繪只有一張（平常），沒有效果層；情緒靠表符"
   },
   {
    "id": "blackwing_ninja",
    "label": "勇者・給貓卍金幣",
    "kind": "speech",
-   "faces": [],
+   "faces": [
+    {
+     "key": "平常",
+     "set": "normal",
+     "face": "neutral",
+     "layers": [],
+     "by_design": false,
+     "ok": [
+      0
+     ],
+     "combos": [
+      {
+       "m": 0,
+       "cell": "勇者・給貓卍金幣，平常",
+       "portrait": {
+        "sprite": "",
+        "frame": 0,
+        "who": "blackwing_ninja",
+        "label": "",
+        "missing": false,
+        "spec": {
+         "who": "blackwing_ninja",
+         "set": "normal",
+         "face": "neutral",
+         "fx": 0
+        }
+       }
+      }
+     ],
+     "sprite": "",
+     "frame": 0
+    }
+   ],
    "legacy_faces": [],
-   "hint": "黑羽小隊（王城戰）：紫忍。勇者類（勇者・XX）一律沒有立繪：只有名牌和台詞",
-   "no_portrait": true
+   "hint": "黑羽小隊（王城戰）：紫忍。立繪只有一張（平常），沒有效果層；情緒靠表符"
   },
   {
    "id": "blackwing_mage",
    "label": "勇者・OvO",
    "kind": "speech",
-   "faces": [],
+   "faces": [
+    {
+     "key": "平常",
+     "set": "normal",
+     "face": "neutral",
+     "layers": [],
+     "by_design": false,
+     "ok": [
+      0
+     ],
+     "combos": [
+      {
+       "m": 0,
+       "cell": "勇者・OvO，平常",
+       "portrait": {
+        "sprite": "",
+        "frame": 0,
+        "who": "blackwing_mage",
+        "label": "",
+        "missing": false,
+        "spec": {
+         "who": "blackwing_mage",
+         "set": "normal",
+         "face": "neutral",
+         "fx": 0
+        }
+       }
+      }
+     ],
+     "sprite": "",
+     "frame": 0
+    }
+   ],
    "legacy_faces": [],
-   "hint": "黑羽小隊（王城戰）：藍法，雷系。勇者類（勇者・XX）一律沒有立繪：只有名牌和台詞",
-   "no_portrait": true
+   "hint": "黑羽小隊（王城戰）：藍法，雷系。立繪只有一張（平常），沒有效果層；情緒靠表符"
   },
   {
    "id": "narrator",
