@@ -18402,6 +18402,22 @@
    "hint": "鬥技場的主人：狐耳、紅色禮服、手上拿著鈴鐺；十連戰要她同意才開打。立繪只有一張（平常），沒有效果層；情緒靠表符"
   },
   {
+   "id": "slug_girl",
+   "label": "蛞蝓少女",
+   "kind": "speech",
+   "faces": [],
+   "legacy_faces": [],
+   "no_portrait": true
+  },
+  {
+   "id": "spring_keeper",
+   "label": "湯守娘",
+   "kind": "speech",
+   "faces": [],
+   "legacy_faces": [],
+   "no_portrait": true
+  },
+  {
    "id": "hero_swordsman",
    "label": "勇者・劍士",
    "kind": "speech",

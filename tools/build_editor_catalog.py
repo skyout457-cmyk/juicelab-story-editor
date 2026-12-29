@@ -41,6 +41,16 @@ def emote_names(game):
         names[int(n)] = (key, zh)
     return names
 
+def add_draft_speakers(speakers):
+    # 編導可以先寫台詞。角色加入遊戲的立繪規格後，自動採用正式項目。
+    pos = next((i for i, s in enumerate(speakers) if s["id"] == "hero_swordsman"), len(speakers))
+    for sid, label in (("slug_girl", "蛞蝓少女"), ("spring_keeper", "湯守娘")):
+        if any(s["id"] == sid or s["label"] == label for s in speakers):
+            continue
+        speakers.insert(pos, {"id": sid, "label": label, "kind": "speech", "faces": [],
+                              "legacy_faces": [], "no_portrait": True})
+        pos += 1
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--game", default="/workspace/tg/base")
@@ -88,6 +98,7 @@ def main():
         for k in ("hint", "no_portrait", "meet_event"):
             if c.get(k): entry[k] = c[k]
         speakers.append(entry)
+    add_draft_speakers(speakers)
     speakers.append({"id": "narrator", "label": "旁白", "kind": "narration", "faces": [],
                      "hint": "客觀敘述，台詞用全形括號（）包住；沒有名牌、沒有立繪"})
     names = emote_names(a.game)
